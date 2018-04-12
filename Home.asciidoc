@@ -1,3 +1,6 @@
 Welcome to the DeepLearning-Interview wiki!
 机器学习基本问题：
 https://www.springboard.com/blog/machine-learning-interview-questions/
+
+机器学习知识点总结
+https://weifoo.gitbooks.io/noml/
