@@ -7,3 +7,6 @@ https://weifoo.gitbooks.io/noml/
 
 面试之法
 https://wizardforcel.gitbooks.io/the-art-of-programming-by-july/content/index.html
+
+
+https://github.com/julycoding/The-Art-Of-Programming-By-July/blob/master/ebook/zh/Readme.md
