@@ -4,3 +4,6 @@ https://www.springboard.com/blog/machine-learning-interview-questions/
 
 机器学习知识点总结
 https://weifoo.gitbooks.io/noml/
+
+面试之法
+https://wizardforcel.gitbooks.io/the-art-of-programming-by-july/content/index.html
